@@ -1,0 +1,551 @@
+{
+ "--help": {
+  "error": "FileNotFoundError: [Errno 2] No such file or directory: '<repo>/analysis/results/e4/--help/meta.json'"
+ },
+ "ddsp_v2": {
+  "mean": 6.348,
+  "median": 6.366,
+  "n": 85,
+  "wind": -17.5
+ },
+ "ddsp_v2_nonoise": {
+  "mean": 6.629,
+  "median": 6.518,
+  "n": 85,
+  "wind": null
+ },
+ "ddsp_v5_audio": {
+  "mean": 6.087,
+  "median": 6.061,
+  "n": 85,
+  "wind": -16.5
+ },
+ "e6/structured_v10_m1_burst_floor_noise_strongD_rise": {
+  "mean": 5.92,
+  "median": 5.924,
+  "n": 85,
+  "wind": -23.4
+ },
+ "e6/structured_v10_m1_burst_floor_strings_noise_strongD": {
+  "mean": 5.781,
+  "median": 5.759,
+  "n": 85,
+  "wind": -22.0
+ },
+ "e6/structured_v10_m1_burst_noise_strongD": {
+  "mean": 5.865,
+  "median": 5.82,
+  "n": 85,
+  "wind": -19.9
+ },
+ "e6/structured_v10_m1_burst_strings_noise_strongD": {
+  "mean": 5.803,
+  "median": 5.839,
+  "n": 85,
+  "wind": -18.9
+ },
+ "e6/structured_v10_m2_strings_noise_strongD": {
+  "mean": 5.724,
+  "median": 5.72,
+  "n": 85,
+  "wind": -20.0
+ },
+ "e6/structured_v10_m2_strings_noise_strongD_rise": {
+  "mean": 5.732,
+  "median": 5.754,
+  "n": 85,
+  "wind": -20.4
+ },
+ "e6/structured_v11_m1_attn_ahead_contact_noise_strongD_rise": {
+  "mean": 5.833,
+  "median": 5.915,
+  "n": 85,
+  "wind": -24.3
+ },
+ "e6/structured_v11_m1_attn_ahead_noise_strongD_rise": {
+  "mean": 5.867,
+  "median": 5.893,
+  "n": 85,
+  "wind": -24.5
+ },
+ "e6/structured_v11_m1_attn_ahead_rec_noise_strongD_rise": {
+  "mean": 5.818,
+  "median": 5.862,
+  "n": 85,
+  "wind": -21.3
+ },
+ "e6/structured_v11_m1_attn_ahead_xvoice_noise_strongD_rise": {
+  "mean": 5.813,
+  "median": 5.764,
+  "n": 85,
+  "wind": -20.5
+ },
+ "e6/structured_v11_m1_attn_noise_strongD_rise": {
+  "mean": 5.881,
+  "median": 5.869,
+  "n": 85,
+  "wind": -25.3
+ },
+ "e6/structured_v12_final_learnedB_data100_noise_strongD_rise": {
+  "mean": 5.721,
+  "median": 5.655,
+  "n": 85,
+  "wind": -24.3
+ },
+ "e6/structured_v12_final_learnedB_data100x5_noise_strongD_rise": {
+  "mean": 5.817,
+  "median": 5.728,
+  "n": 85,
+  "wind": -21.9
+ },
+ "e6/structured_v12_final_learnedB_noise_strongD_rise": {
+  "mean": 5.815,
+  "median": 5.791,
+  "n": 85,
+  "wind": -23.9
+ },
+ "e6/structured_v12_final_noise_strongD_rise": {
+  "mean": 5.811,
+  "median": 5.782,
+  "n": 85,
+  "wind": -20.6
+ },
+ "e6/structured_v13_ahead_strings_noise_strongD_rise": {
+  "mean": 5.833,
+  "median": 5.868,
+  "n": 85,
+  "wind": -22.5
+ },
+ "e6/structured_v13_final_nocontact_noise_strongD_rise": {
+  "mean": 5.813,
+  "median": 5.739,
+  "n": 85,
+  "wind": -24.6
+ },
+ "e6/structured_v5_body_audio_noise_strongD": {
+  "mean": 6.118,
+  "median": 6.09,
+  "n": 85,
+  "wind": -23.5
+ },
+ "e6/structured_v5_body_audio_noise_strongD_9k": {
+  "mean": 6.148,
+  "median": 6.05,
+  "n": 85,
+  "wind": -19.9
+ },
+ "e6/structured_v5_body_audio_noise_strongD_both": {
+  "mean": 6.15,
+  "median": 6.129,
+  "n": 85,
+  "wind": -22.3
+ },
+ "e6/structured_v5_body_audio_noise_strongD_linonly": {
+  "mean": 6.303,
+  "median": 6.277,
+  "n": 85,
+  "wind": -20.1
+ },
+ "e6/structured_v5_body_audio_noise_strongD_logmag": {
+  "mean": 6.153,
+  "median": 6.052,
+  "n": 85,
+  "wind": -22.5
+ },
+ "e6/structured_v5_body_audio_nonoise_strongD": {
+  "mean": 6.635,
+  "median": 6.549,
+  "n": 85,
+  "wind": null
+ },
+ "e6/structured_v5_body_audio_nonoise_strongD_9k": {
+  "mean": 6.613,
+  "median": 6.466,
+  "n": 85,
+  "wind": null
+ },
+ "e6/structured_v5_gated_noise_strongD": {
+  "mean": 6.223,
+  "median": 6.291,
+  "n": 85,
+  "wind": -41.3
+ },
+ "e6/structured_v8_combo_noise_strongD_both": {
+  "mean": 6.169,
+  "median": 6.171,
+  "n": 85,
+  "wind": -20.2
+ },
+ "e6/structured_v8_gated_noise_strongD": {
+  "mean": 6.094,
+  "median": 6.053,
+  "n": 85,
+  "wind": -56.3
+ },
+ "e6/structured_v9_base_t32_noise_strongD": {
+  "mean": 5.931,
+  "median": 5.953,
+  "n": 85,
+  "wind": -19.0
+ },
+ "e6/structured_v9_t32_no_gate_noise_strongD": {
+  "mean": 5.865,
+  "median": 5.88,
+  "n": 85,
+  "wind": -21.1
+ },
+ "e6/structured_v9_t32_no_gate_noise_strongD_contact_rise": {
+  "mean": 5.869,
+  "median": 5.854,
+  "n": 85,
+  "wind": -19.9
+ },
+ "e6/structured_v9_timbre32_noise_strongD": {
+  "mean": 5.84,
+  "median": 5.752,
+  "n": 85,
+  "wind": -51.6
+ },
+ "e6/structured_v9_timbre32_noise_strongD_9k": {
+  "mean": 5.882,
+  "median": 5.816,
+  "n": 85,
+  "wind": -45.1
+ },
+ "e6/structured_v9_timbre_noise_strongD": {
+  "mean": 5.864,
+  "median": 5.811,
+  "n": 85,
+  "wind": -52.8
+ },
+ "structured_v10_m1_burst": {
+  "mean": 5.774,
+  "median": 5.804,
+  "n": 85,
+  "wind": -21.7
+ },
+ "structured_v10_m1_burst_floor": {
+  "mean": 5.811,
+  "median": 5.85,
+  "n": 85,
+  "wind": -25.7
+ },
+ "structured_v10_m1_burst_floor_strings": {
+  "mean": 5.701,
+  "median": 5.69,
+  "n": 85,
+  "wind": -25.5
+ },
+ "structured_v10_m1_burst_strings": {
+  "mean": 5.688,
+  "median": 5.68,
+  "n": 85,
+  "wind": -22.7
+ },
+ "structured_v10_m2_attn": {
+  "mean": 5.728,
+  "median": 5.756,
+  "n": 85,
+  "wind": -21.4
+ },
+ "structured_v10_m2_bilstm": {
+  "mean": 5.705,
+  "median": 5.725,
+  "n": 85,
+  "wind": -19.8
+ },
+ "structured_v10_m2_burst": {
+  "mean": 5.773,
+  "median": 5.719,
+  "n": 85,
+  "wind": -17.9
+ },
+ "structured_v10_m2_floor": {
+  "mean": 5.816,
+  "median": 5.8,
+  "n": 85,
+  "wind": -22.4
+ },
+ "structured_v10_m2_lstm": {
+  "mean": 5.799,
+  "median": 5.744,
+  "n": 85,
+  "wind": -19.0
+ },
+ "structured_v10_m2_slow": {
+  "mean": 5.754,
+  "median": 5.761,
+  "n": 85,
+  "wind": -21.5
+ },
+ "structured_v10_m2_strings": {
+  "mean": 5.666,
+  "median": 5.631,
+  "n": 85,
+  "wind": -22.9
+ },
+ "structured_v10_m2_strings_attn": {
+  "mean": 5.713,
+  "median": 5.674,
+  "n": 85,
+  "wind": -21.3
+ },
+ "structured_v10_m2_strings_bilstm": {
+  "mean": 5.683,
+  "median": 5.64,
+  "n": 85,
+  "wind": -20.5
+ },
+ "structured_v10_m2_strings_seed1": {
+  "mean": 5.721,
+  "median": 5.607,
+  "n": 85,
+  "wind": -21.3
+ },
+ "structured_v10_m2_strings_xvoice": {
+  "mean": 5.644,
+  "median": 5.567,
+  "n": 85,
+  "wind": -22.2
+ },
+ "structured_v11_m1_attn": {
+  "mean": 5.803,
+  "median": 5.797,
+  "n": 85,
+  "wind": -24.2
+ },
+ "structured_v11_m1_attn_ahead": {
+  "mean": 5.757,
+  "median": 5.739,
+  "n": 85,
+  "wind": -26.8
+ },
+ "structured_v11_m1_attn_ahead_contact": {
+  "mean": 5.73,
+  "median": 5.774,
+  "n": 85,
+  "wind": -26.9
+ },
+ "structured_v11_m1_attn_ahead_rec": {
+  "mean": 5.722,
+  "median": 5.706,
+  "n": 85,
+  "wind": -23.6
+ },
+ "structured_v11_m1_attn_ahead_rec32": {
+  "mean": 5.749,
+  "median": 5.769,
+  "n": 85,
+  "wind": -23.8
+ },
+ "structured_v11_m1_attn_ahead_xvoice": {
+  "mean": 5.713,
+  "median": 5.666,
+  "n": 85,
+  "wind": -23.7
+ },
+ "structured_v11_m1_strings_decay": {
+  "mean": 5.716,
+  "median": 5.704,
+  "n": 85,
+  "wind": -25.0
+ },
+ "structured_v11_m1_strings_guitarB": {
+  "mean": 5.693,
+  "median": 5.728,
+  "n": 85,
+  "wind": -25.8
+ },
+ "structured_v11_m1_strings_oldB": {
+  "mean": 5.751,
+  "median": 5.687,
+  "n": 85,
+  "wind": -24.3
+ },
+ "structured_v11_m1_strings_oldvoices": {
+  "mean": 5.729,
+  "median": 5.699,
+  "n": 85,
+  "wind": -26.1
+ },
+ "structured_v11_m2_rec": {
+  "mean": 5.748,
+  "median": 5.73,
+  "n": 85,
+  "wind": -19.4
+ },
+ "structured_v12_final": {
+  "mean": 5.693,
+  "median": 5.641,
+  "n": 85,
+  "wind": -26.5
+ },
+ "structured_v12_final_learnedB": {
+  "mean": 5.711,
+  "median": 5.645,
+  "n": 85,
+  "wind": -31.6
+ },
+ "structured_v12_final_learnedB_data100": {
+  "mean": 5.645,
+  "median": 5.565,
+  "n": 85,
+  "wind": -26.6
+ },
+ "structured_v12_final_learnedB_data100x5": {
+  "mean": 5.617,
+  "median": 5.541,
+  "n": 85,
+  "wind": -24.7
+ },
+ "structured_v13_ahead_strings": {
+  "mean": 5.718,
+  "median": 5.738,
+  "n": 85,
+  "wind": -24.0
+ },
+ "structured_v13_final_nocontact": {
+  "mean": 5.706,
+  "median": 5.61,
+  "n": 85,
+  "wind": -25.0
+ },
+ "structured_v2": {
+  "mean": 6.302,
+  "median": 6.294,
+  "n": 85,
+  "wind": -15.9
+ },
+ "structured_v2_bodyir": {
+  "mean": 6.321,
+  "median": 6.335,
+  "n": 85,
+  "wind": -22.7
+ },
+ "structured_v2_bodyir_nonoise": {
+  "mean": 6.364,
+  "median": 6.308,
+  "n": 85,
+  "wind": null
+ },
+ "structured_v4_body": {
+  "mean": 6.278,
+  "median": 6.222,
+  "n": 85,
+  "wind": -20.7
+ },
+ "structured_v4_body_reverb": {
+  "mean": 6.316,
+  "median": 6.281,
+  "n": 85,
+  "wind": -20.3
+ },
+ "structured_v5_body_audio": {
+  "mean": 6.003,
+  "median": 5.871,
+  "n": 85,
+  "wind": -25.2
+ },
+ "structured_v5_gated": {
+  "mean": 6.145,
+  "median": 6.192,
+  "n": 85,
+  "wind": -41.3
+ },
+ "structured_v6_mel_noise": {
+  "mean": 6.072,
+  "median": 6.011,
+  "n": 85,
+  "wind": -19.8
+ },
+ "structured_v6_mel_nonoise": {
+  "mean": 6.18,
+  "median": 6.234,
+  "n": 85,
+  "wind": null
+ },
+ "structured_v8_bodyhi": {
+  "mean": 6.018,
+  "median": 6.027,
+  "n": 85,
+  "wind": -21.0
+ },
+ "structured_v8_click": {
+  "mean": 6.003,
+  "median": 5.913,
+  "n": 85,
+  "wind": -22.9
+ },
+ "structured_v8_combo": {
+  "mean": 6.002,
+  "median": 5.992,
+  "n": 85,
+  "wind": -21.8
+ },
+ "structured_v8_combo_nonoise": {
+  "mean": 6.03,
+  "median": 6.017,
+  "n": 85,
+  "wind": null
+ },
+ "structured_v8_gated": {
+  "mean": 6.001,
+  "median": 5.961,
+  "n": 85,
+  "wind": -59.3
+ },
+ "structured_v8_squeak": {
+  "mean": 6.026,
+  "median": 5.944,
+  "n": 85,
+  "wind": -23.9
+ },
+ "structured_v8_symp": {
+  "mean": 6.027,
+  "median": 5.943,
+  "n": 85,
+  "wind": -22.3
+ },
+ "structured_v8_twodecay": {
+  "mean": 6.04,
+  "median": 6.057,
+  "n": 85,
+  "wind": -22.8
+ },
+ "structured_v9_base_t32": {
+  "mean": 5.823,
+  "median": 5.884,
+  "n": 85,
+  "wind": -21.5
+ },
+ "structured_v9_t32_no_gate": {
+  "mean": 5.786,
+  "median": 5.767,
+  "n": 85,
+  "wind": -21.3
+ },
+ "structured_v9_t32_simple": {
+  "mean": 5.786,
+  "median": 5.737,
+  "n": 85,
+  "wind": -49.2
+ },
+ "structured_v9_timbre": {
+  "mean": 5.821,
+  "median": 5.771,
+  "n": 85,
+  "wind": -52.0
+ },
+ "structured_v9_timbre32": {
+  "mean": 5.772,
+  "median": 5.678,
+  "n": 85,
+  "wind": -51.3
+ },
+ "structured_v9_timbre32late": {
+  "mean": 5.792,
+  "median": 5.67,
+  "n": 85,
+  "wind": -54.0
+ }
+}

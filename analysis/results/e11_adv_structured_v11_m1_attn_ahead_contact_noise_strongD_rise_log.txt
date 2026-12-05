@@ -1,0 +1,42 @@
+<repo>/.venv/lib/python3.10/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+before: {"test_loss": 5.730762352662928, "n_windows": 85, "share_burst_db": -36.12476011894422, "share_strings_db": -0.11562580350355417, "share_body_db": -16.409460714709045, "share_contact_db": -39.47304396823755, "share_floor_db": -31.92470036921759, "share_noise_db": -26.171294617291746, "quiet_noise_db": -26.677349090576172}
+  step   100  D 1.986  spec 0.000  adv 0.000  fm 0.000 (146 s)
+  step   200  D 1.963  spec 0.000  adv 0.000  fm 0.000 (249 s)
+  step   300  D 1.947  spec 5.528  adv 1.348  fm 0.483 (391 s)
+  step   400  D 1.913  spec 5.611  adv 1.559  fm 0.471 (536 s)
+  step   500  D 1.896  spec 5.651  adv 0.978  fm 0.502 (688 s)
+  step   600  D 1.891  spec 5.760  adv 0.941  fm 0.496 (820 s)
+  step   700  D 1.876  spec 5.733  adv 1.330  fm 0.529 (935 s)
+  step   800  D 1.850  spec 5.534  adv 1.188  fm 0.490 (1078 s)
+  step   900  D 1.798  spec 5.571  adv 1.184  fm 0.488 (1299 s)
+  step  1000  D 1.804  spec 5.327  adv 1.545  fm 0.553 (1499 s)
+  EVAL step 1000: {"test_loss": 5.803563471401439, "n_windows": 85, "share_burst_db": -34.005030900754875, "share_strings_db": -0.23010600080012975, "share_body_db": -14.193146219773354, "share_contact_db": -37.915719300395516, "share_floor_db": -31.755445216689075, "share_noise_db": -19.101319294474568, "quiet_noise_db": -25.480871200561523}
+  step  1100  D 1.800  spec 5.585  adv 1.310  fm 0.597 (1716 s)
+  step  1200  D 1.797  spec 5.641  adv 1.330  fm 0.622 (1916 s)
+  step  1300  D 1.785  spec 5.560  adv 1.266  fm 0.616 (2116 s)
+  step  1400  D 1.785  spec 5.482  adv 1.329  fm 0.612 (2318 s)
+  step  1500  D 1.805  spec 5.662  adv 1.338  fm 0.612 (2515 s)
+  step  1600  D 1.799  spec 5.537  adv 1.269  fm 0.631 (2714 s)
+  step  1700  D 1.743  spec 5.515  adv 1.460  fm 0.653 (2914 s)
+  step  1800  D 1.743  spec 5.550  adv 1.356  fm 0.684 (3108 s)
+  step  1900  D 1.769  spec 5.705  adv 1.290  fm 0.706 (3304 s)
+  step  2000  D 1.726  spec 5.636  adv 1.314  fm 0.671 (3505 s)
+  EVAL step 2000: {"test_loss": 5.8225158803603225, "n_windows": 85, "share_burst_db": -34.44724640577528, "share_strings_db": -0.28047265793487197, "share_body_db": -13.375184678233795, "share_contact_db": -37.852719459402955, "share_floor_db": -31.935079269972725, "share_noise_db": -18.12318118653041, "quiet_noise_db": -24.280986785888672}
+  step  2100  D 1.711  spec 5.511  adv 1.590  fm 0.666 (3722 s)
+  step  2200  D 1.734  spec 5.569  adv 1.151  fm 0.684 (3921 s)
+  step  2300  D 1.694  spec 5.636  adv 1.461  fm 0.691 (4119 s)
+<repo>/.venv/lib/python3.10/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+resumed at step 2000
+  step  2100  D 1.694  spec 5.513  adv 1.349  fm 0.675 (66 s)
+  step  2200  D 1.712  spec 5.556  adv 1.367  fm 0.701 (132 s)
+  step  2300  D 1.692  spec 5.638  adv 1.397  fm 0.678 (256 s)
+  step  2400  D 1.721  spec 5.650  adv 1.184  fm 0.709 (440 s)
+  step  2500  D 1.736  spec 5.232  adv 1.577  fm 0.644 (639 s)
+  step  2600  D 1.695  spec 5.633  adv 1.646  fm 0.725 (838 s)
+  step  2700  D 1.733  spec 5.438  adv 1.517  fm 0.667 (1036 s)
+  step  2800  D 1.750  spec 5.254  adv 1.467  fm 0.668 (1235 s)
+  step  2900  D 1.670  spec 5.764  adv 1.468  fm 0.729 (1434 s)
+  step  3000  D 1.663  spec 5.747  adv 1.402  fm 0.734 (1632 s)
+  EVAL step 3000: {"test_loss": 5.8340302242952236, "n_windows": 85, "share_burst_db": -35.263848957326125, "share_strings_db": -0.2587954301463678, "share_body_db": -13.677565303905098, "share_contact_db": -38.22340272673004, "share_floor_db": -31.993994445512854, "share_noise_db": -18.572890662032524, "quiet_noise_db": -24.665620803833008}

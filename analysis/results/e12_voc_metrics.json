@@ -1,0 +1,94 @@
+{
+ "voc-bigvgan24-original": {
+  "mean": 4.238
+ },
+ "voc-bigvgan24-e6-structured_v12_final_learnedB_noise_strongD_rise": {
+  "mean": 6.105
+ },
+ "voc-bigvgan44-original48": {
+  "mean": 4.402
+ },
+ "voc-bigvgan44-e6-structured_v12_final_learnedB_noise_strongD_rise": {
+  "mean": 6.033
+ },
+ "voc-discoder-original44k": {
+  "mean": 4.459
+ },
+ "voc-discoder-e6-structured_v12_final_learnedB_noise_strongD_rise": {
+  "mean": 6.107
+ },
+ "voc-p2_real-original": {
+  "mean": 4.082,
+  "note": "phase-2 eval at step 8000"
+ },
+ "voc-p2_real-e6-structured_v12_final_learnedB_noise_strongD_rise": {
+  "mean": 5.891,
+  "note": "v1_mix20 step-0 eval (= p2_real on the DDSP mix)"
+ },
+ "voc-p2_real-v3_x0res-d20-e6-structured_v12_final_learnedB_noise_strongD_rise": {
+  "mean": 6.078,
+  "texture": 0.48,
+  "note": "e12_diffusion --eval-only --vocoder p2_real; identity in the same eval 5.880"
+ },
+ "voc-p2_real-v3b_flow-e6-structured_v12_final_learnedB_noise_strongD_rise": {
+  "mean": 5.874,
+  "texture": 0.27,
+  "note": "e12_diffusion --eval-only --vocoder p2_real; identity in the same eval 5.880"
+ },
+ "voc-v1_mix20-e6-structured_v12_final_learnedB_noise_strongD_rise": {
+  "mean": 5.796,
+  "note": "v1_mix20 eval at step 6000 (2000: 5.814, 4000: 5.817)"
+ },
+ "voc-v2_inject20-e6-structured_v12_final_learnedB_noise_strongD_rise": {
+  "mean": 5.762,
+  "note": "v2_inject20 eval at step 6000 (2000: 5.794, 4000: 5.790)"
+ },
+ "voc-s_stems20b-e6-structured_v12_final_learnedB_noise_strongD_rise": {
+  "mean": 5.763,
+  "note": "s_stems20b eval at step 6000"
+ },
+ "voc-p4_v2_strings20-e6-structured_v12_final_learnedB_noise_strongD_rise": {
+  "mean": 6.17,
+  "note": "p4_v2_strings20 eval at step 6000"
+ },
+ "voc-p5_real44-original": {
+  "mean": 4.493,
+  "note": "phase-5 eval at step 8000 (pretrained 4.382; 4.449 at step 6000)"
+ },
+ "voc-p5_real44-e6-structured_v12_final_learnedB_noise_strongD_rise": {
+  "mean": 6.002,
+  "note": "p5_v2_mix20_44k step-0 eval (= p5_real44 on the DDSP mix)"
+ },
+ "voc-v1_mix100-e6-structured_v12_final_learnedB_data100_noise_strongD_rise": {
+  "mean": 5.753,
+  "note": "v1_mix100 eval at step 6000"
+ },
+ "voc-v2_fav20-e6-structured_v9_base_t32_noise_strongD": {
+  "mean": 5.792,
+  "note": "v2_fav20 eval at step 6000"
+ },
+ "voc-v2_recddsp20-e6-structured_v12_final_learnedB_noise_strongD_rise": {
+  "mean": 5.719,
+  "note": "v2_recddsp20 eval at the last step"
+ },
+ "voc-v2_rectable20-e6-structured_v12_final_learnedB_noise_strongD_rise": {
+  "mean": 5.742,
+  "note": "v2_rectable20 eval at the last step"
+ },
+ "voc-v2_nocontact20-e6-structured_v13_final_nocontact_noise_strongD_rise": {
+  "mean": 5.761,
+  "note": "v2_nocontact20 eval at the last step"
+ },
+ "voc-v2_x5-e6-structured_v12_final_learnedB_data100x5_noise_strongD_rise": {
+  "mean": 5.724,
+  "note": "v2_x5 eval at the last step"
+ },
+ "voc-v2_recddspx5-e6-structured_v12_final_learnedB_data100x5_noise_strongD_rise": {
+  "mean": 5.661,
+  "note": "v2_recddspx5 eval at the last step"
+ },
+ "voc-v2_recddsp100-e6-structured_v12_final_learnedB_data100_noise_strongD_rise": {
+  "mean": 5.646,
+  "note": "v2_recddsp100 eval at the last step"
+ }
+}
